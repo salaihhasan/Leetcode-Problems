@@ -1,6 +1,6 @@
 class Solution {
 public:
-     int lcs(int i,int j, string &a, string &b, vector<vector<int>> &dp) {
+    int lcs(int i,int j, string &a, string &b, vector<vector<int>> &dp) {
         if(i < 0 or j < 0) return 0;
         if(dp[i][j] != -1) return dp[i][j];
         if(a[i] == b[j]) return dp[i][j] = 1+lcs(i-1,j-1,a,b,dp);
@@ -8,7 +8,7 @@ public:
     }
     
     int longestPalindromeSubseq(string s) {
-         int m = s.size();
+        int m = s.size();
         int n = s.size();
         vector<vector<int>> dp(m,vector<int>(n,-1));
         string s2 = s;
