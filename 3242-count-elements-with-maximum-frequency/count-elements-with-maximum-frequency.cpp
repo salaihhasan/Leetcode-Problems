@@ -8,11 +8,11 @@ public:
         }
 
         int max = 0, total = 0;
-        for(const auto& it : um){
+        for(const auto &it : um){
             if(it.second > max) max = it.second;
         }
 
-        for(const auto& it : um){
+        for(const auto &it : um){
             if(it.second == max) total += it.second;
         }
 
