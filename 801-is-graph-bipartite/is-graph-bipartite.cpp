@@ -16,7 +16,6 @@ public:
                     q.push(node);
                     visited[node] =  (visited[front] == 1) ? 2 : 1;
                 }
-
               }
           }
           return true;
